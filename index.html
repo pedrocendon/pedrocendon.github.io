@@ -1,146 +1,183 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pedro - Desenvolvedor e UX/UI Designer</title>
-  <meta name="description" content="Desenvolvedor e Designer">
-  <link rel="stylesheet" href="./css/style.min.css">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap" rel="stylesheet">
-</head>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Cendon — UI/UX Designer & Frontend Developer</title>
+<meta name="description" content="Freelance UI/UX design in Figma and responsive frontend development. Explore Radar de Leilões and Nomaire. Based in Brazil, available worldwide.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="alternate" hreflang="pt-BR" href="?lang=pt">
+<link rel="alternate" hreflang="en" href="?lang=en">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#0b0b0d;--paper:#f6f2eb;--accent:#ff7845;--line:#ffffff26;color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.6 Arial,Helvetica,sans-serif}
+html:lang(en) [lang=pt-BR],html:lang(pt) [lang=en]{display:none}
+a{color:inherit;text-decoration:none;transition:color .2s,background .2s}
+a:hover,.accent,html:lang(en) .en,html:lang(pt) .pt{color:var(--accent)}
+:focus-visible{outline:3px solid #7ae6ff;outline-offset:5px}
+.wrap{width:min(87%,1420px);margin:auto}
+header,.row,nav,.langs,.actions,.brand{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{min-height:86px;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:700;letter-spacing:-1px;gap:10px}
+nav{gap:clamp(18px,3vw,58px);font-size:14px}
+small,.label,.langs,.num{font:12px/1.5 'Courier New',monospace;letter-spacing:.1em;text-transform:uppercase}
+.langs{gap:2px}.langs a{padding:11px 7px}
+.hero{isolation:isolate;position:relative;background:#121014}
+canvas{width:100%;height:100%;position:absolute;inset:0;z-index:-2}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#09090cf7,#09090cd9 29%,transparent 67%),linear-gradient(#08090cc9,transparent 25%,transparent 73%,var(--ink))}
+.intro{padding:clamp(90px,13vh,170px) 0 116px}
+.label{display:flex;align-items:center;gap:12px}
+.label:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px #ff672e}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(80px,9.4vw,162px);line-height:.84;letter-spacing:-.083em;margin:36px 0 30px -.055em}
+h1 b{color:var(--accent)}
+.role{font-size:clamp(20px,2.1vw,36px);line-height:1.17;letter-spacing:-.04em}
+.actions{margin-top:38px;justify-content:start;gap:26px;flex-wrap:wrap;font-size:15px;font-weight:bold}
+.btn{display:inline-flex;align-items:center;gap:24px;background:var(--accent);padding:15px 23px;color:#130d0b;border-radius:4px}
+.btn:hover{background:#ffab78;color:black}
+.strip{padding-bottom:26px;color:#c5bfb9}
+section,footer{padding:88px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(40px,5.3vw,92px);letter-spacing:-.065em;line-height:1.03;font-weight:500}
+.num{color:var(--accent);display:block;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,72px);margin-top:48px}
+article{display:flex;flex-direction:column;align-items:start}
+.art{width:100%;display:block;overflow:hidden;background:#192427;border-radius:6px}
+.art svg{display:block;width:100%;transition:transform .65s}
+.art:hover svg{transform:scale(1.04)}
+h3{font-size:clamp(26px,2.5vw,48px);letter-spacing:-.045em;line-height:1.14;font-weight:500;margin:24px 0 14px}
+p{color:#bbb9b8;max-width:60ch;text-wrap:pretty}
+article p{margin-bottom:22px}
+.link{margin-top:auto;border-bottom:1px solid var(--accent);padding-bottom:4px;font-size:16px}
+.service{display:grid;grid-template-columns:40% 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.service:first-of-type{margin-top:44px}.service h3{margin:0;font-size:clamp(22px,2vw,36px)}
+#about .grid{margin:0}#about p+p{margin-top:20px}
+footer{background:radial-gradient(ellipse at 90% 130%,#80341c,transparent 60%);padding-bottom:38px}
+footer p{margin:24px 0}footer .row{margin-top:90px}
+.email{font-size:clamp(19px,3vw,50px);letter-spacing:-.04em;border-bottom:1px solid}
+@media(max-width:760px){
+body{font-size:16px}.wrap{width:89%}header{min-height:68px}nav{display:none}.brand{font-size:17px}
+.intro{padding:65px 0 245px}.hero:before{background:linear-gradient(#09090cf5,#09090c99 36%,transparent 71%,#0b0b0d),linear-gradient(90deg,#09090c90,transparent)}
+h1{font-size:clamp(70px,18vw,108px);margin:26px 0 22px}.actions{font-size:14px;gap:17px;margin-top:25px}.btn{padding:13px 16px;gap:12px}
+small,.label,.num{font-size:10px}.strip small:last-child{display:none}.grid,.service{grid-template-columns:1fr}.grid{gap:44px;margin-top:32px}.service{gap:12px}section,footer{padding:56px 0}footer .row{margin-top:60px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
 <body>
-  <header class="header">
-    <img src="./img/marca.svg" alt="Pedro" width="104" height="38">
-    <nav>
-      <ul class="header-menu">
-        <li><a href="#experiencia">Experiência</a></li>
-        <li><a href="#formacao">Formação</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main class="container introducao">
-    <img src="./img/perfil.jpg" alt="Personagem de videogame" width="360" height="520">
-    <div>
-      <h1>
-        Desenvolvedor<br>Front End &<br>UX/UI Designer
-      </h1>
-      <p>Localizado em Belo Horizonte</p>
-    </div>
-  </main>
-
-  <section class="container experiencia" id="experiencia" aria-label="Experiência">
-    <h2 class="subtitulo">Experiência</h2>
-    <div>
-      <p class="experiencia-texto">Desenvolvo pequenos projetos como o Sonic Scape utilizando <strong>HTML</strong>, <strong>CSS</strong> e <strong>JavaScript</strong>. Para aplicativos web como o Safebox, eu trabalhei no <strong>UX</strong> e <strong>UI Design</strong> do projeto.</p>
-
-      <div class="empresa">
-        <span class="empresa-ano">2045</span>
-        <h3 class="empresa-titulo">Sonic Scape</h3>
-        <span class="empresa-titulo">Desenvolvedor Júnior</span>
-        <p class="empresa-texto">Desenvolvo pequenos projetos como o Sonic Scape utilizando HTML, CSS e JavaScript. Para web</p>
-        <ul class="empresa-habilidades">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>UX Design</li>
-          <li>UI Design</li>
-        </ul>
-      </div>
-
-      <div class="empresa">
-        <span class="empresa-ano">2044-45</span>
-        <h3 class="empresa-titulo">Safebox</h3>
-        <span class="empresa-titulo">Estagiário</span>
-        <p class="empresa-texto">Desenvolvo pequenos projetos como o Safebox utilizando HTML, CSS e JavaScript. Para aplicativos mobile como o Safebox</p>
-        <ul class="empresa-habilidades">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-        </ul>
-      </div>
-
-      <div class="empresa">
-        <span class="empresa-ano">2044</span>
-        <h3 class="empresa-titulo">Aurora</h3>
-        <span class="empresa-titulo">Voluntário</span>
-        <p class="empresa-texto">Desenvolvo pequenos projetos como o Aurora utilizando HTML, CSS e JavaScript. </p>
-        <ul class="empresa-habilidades">
-          <li>Email Marketing</li>
-          <li>HTML</li>
-          <li>UX Design</li>
-          <li>UI Design</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="formacao" id="formacao" aria-label="Formação">
-    <div class="formacao-container">
-      <h2 class="subtitulo">Formação</h2>
-
-      <div>
-        <p class="formacao-texto">
-          Minha mais recente experiência acadêmica foi a <strong>graduação</strong> que estou fazendo em <strong>Sistemas de Informação</strong>. Além disso me mantenho sempre atualizado com intensivos cursos online.
-        </p>
-        <ul class="faculdade-lista">
-          <li class="faculdade">
-            <span class="faculdade-tipo">Bacharel</span>
-            <h3 class="faculdade-curso">Sistemas de Informação</h3>
-            <span class="faculdade-instituicao">UNA</span>
-          </li>
-          <li class="faculdade">
-            <span class="faculdade-tipo">Bacharel</span>
-            <h3 class="faculdade-curso">Sistemas de Informação</h3>
-            <span class="faculdade-instituicao">UNA</span>
-          </li>
-          <li class="faculdade">
-            <span class="faculdade-tipo">Bacharel</span>
-            <h3 class="faculdade-curso">Sistemas de Informação</h3>
-            <span class="faculdade-instituicao">UNA</span>
-          </li>
-        </ul>
-        <div class="formacao-extra">
-          <div class="cursos">
-            <h3>Cursos Intensivos</h3>
-            <ul>
-              <li>UX Design & UI Design <span>56h</span></li>
-              <li>Front End para Iniciantes <span>72h</span></li>
-              <li>Google Cloud Academy <span>45h</span></li>
-            </ul>
-          </div>
-          <div class="idiomas">
-            <h3>Idiomas</h3>
-            <ul>
-              <li>Inglês <span>/ Avançado</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer" id="contato">
-    <div class="footer-container">
-      <p class="footer-texto">
-        Estou disponível para novos projetos no momento. Entre em contato comigo e marcamos uma conversa👋
-      </p>
-      <ul class="footer-contato">
-        <li>cendon_p@hotmail.com</li>
-        <li>+55 31 9999-9999</li>
-        <li><a href="/">@pdszc</a></li>
-      </ul>
-      <p class="footer-copy">Pedro. Alguns direitos reservados</p>
-    </div>
-  </footer>
-
-</body>
-
-</html>
+<div class="hero" id="top">
+<canvas aria-hidden="true"></canvas>
+<div class="wrap">
+<header>
+<a href="#top" class="brand"><svg width="34" height="30" viewBox="0 0 34 30" fill="#ff7845" aria-hidden="true"><path d="M0 27 9 3h15l-3 7h-8l-1 3h8l-3 6H9l-3 8zM26 3h8l-3 7h-7l-4 11h8l-3 6H10l3-6h2z"/></svg>Pedro Cendon</a>
+<nav><a href="#work"><span lang="en">Work</span><span lang="pt-BR">Projetos</span></a><a href="#services"><span lang="en">Services</span><span lang="pt-BR">Serviços</span></a><a href="#about"><span lang="en">About</span><span lang="pt-BR">Sobre</span></a><a href="#contact"><span lang="en">Contact</span><span lang="pt-BR">Contato</span> ↗</a></nav>
+<div class="langs"><a href="?lang=en" class="en" aria-label="English">EN</a> / <a class="pt" href="?lang=pt" aria-label="Português">PT</a></div>
+</header>
+<div class="intro">
+<div class="label"><span lang="en">Available for freelance work</span><span lang="pt-BR">Disponível para projetos freelance</span></div>
+<h1>Pedro<br>Cendon<b>.</b></h1>
+<div class="role"><span lang="en">UI/UX Designer &amp;</span><span lang="pt-BR">Designer UI/UX e</span><br><span lang="en">Frontend Developer</span><span lang="pt-BR">Desenvolvedor Frontend</span></div>
+<div class="actions"><a class="btn" href="#contact"><span lang="en">Start a project</span><span lang="pt-BR">Vamos conversar</span> <span>↗</span></a><a href="#work"><span lang="en">View work</span><span lang="pt-BR">Ver projetos</span> ↓</a></div>
+</div>
+<div class="row strip"><small>Belo Horizonte, <span lang="en">Brazil</span><span lang="pt-BR">Brasil</span> &nbsp; / &nbsp; UTC−3</small><small><span lang="en">Remote worldwide</span><span lang="pt-BR">Atendimento remoto global</span></small></div>
+</div></div>
+<main class="wrap">
+<section id="work"><span class="num">01 / <span lang="en">Portfolio</span><span lang="pt-BR">Portfólio</span></span><h2><span lang="en">Selected work</span><span lang="pt-BR">Projetos em destaque</span></h2>
+<div class="grid">
+<article>
+<a class="art" href="https://github.com/pedrocendon/radar-de-leiloes" aria-label="Radar de Leilões · GitHub">
+<svg viewBox="0 0 600 400" aria-hidden="true">
+<defs><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#164d55"/><stop offset="1" stop-color="#071b24"/></linearGradient><pattern id="mesh" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#89f8da" opacity=".12"/></pattern></defs>
+<path fill="url(#blue)" d="M0 0H600V400H0z"/><path fill="url(#mesh)" d="M0 0H600V400H0z"/>
+<g transform="translate(390 202)" stroke="#6cfadc" fill="none">
+<circle r="176" opacity=".24"/><circle r="133" opacity=".42"/><circle r="90" opacity=".6"/><circle r="48"/>
+<path d="M0 0 90-151A176 176 0 0 1 175-19Z" fill="#6cfadc" fill-opacity=".23" stroke="none"/><path d="M0 0 175-19"/>
+<g fill="#afffe7"><circle r="6"/><circle cx="101" cy="-86" r="6"/><circle cx="37" cy="82" r="5"/></g></g>
+<g fill="white" font-family="Arial" font-weight="bold" font-size="59" letter-spacing="-3"><text x="42" y="187">Radar de</text><text x="42" y="247">Leilões</text></g>
+</svg></a>
+<h3>Radar de Leilões</h3>
+<p><span lang="en">I designed and built a real estate auction tracker. Buyers can search, save properties and see when prices drop or auctions move to another date or get canceled.</span><span lang="pt-BR">Projetei e desenvolvi uma interface para acompanhar leilões de imóveis. Quem compra pode buscar e salvar imóveis e receber alertas de queda de preço, mudança de data ou cancelamento.</span></p>
+<a class="link" href="https://github.com/pedrocendon/radar-de-leiloes"><span lang="en">Watch the 37s demo in Portuguese</span><span lang="pt-BR">Ver demonstração de 37 segundos</span> ↗</a>
+</article>
+<article>
+<a class="art" href="https://payhip.com/b/YqflB" aria-label="Nomaire · Payhip">
+<svg viewBox="0 0 600 400" aria-hidden="true">
+<defs><linearGradient id="wall" x2="1" y2=".4"><stop stop-color="#f2e5d0"/><stop offset="1" stop-color="#b9a18b"/></linearGradient><linearGradient id="clay"><stop stop-color="#653a29"/><stop offset=".2" stop-color="#995235"/><stop offset=".73" stop-color="#d3895c"/><stop offset="1" stop-color="#ffc69b"/></linearGradient></defs>
+<path fill="url(#wall)" d="M0 0H600V400H0z"/><path d="M270 0H490L290 400H70Z" fill="#fff7dd" opacity=".35"/>
+<ellipse cx="359" cy="352" rx="145" ry="10" opacity=".25"/>
+<path fill="url(#clay)" d="M407 63H486C461 181 591 163 540 312Q530 340 504 352H390Q360 335 352 298C318 168 425 184 407 63"/>
+<ellipse cx="446.5" cy="63" rx="39.5" ry="6" fill="#48281b" stroke="#d48963" stroke-width="3"/>
+<text x="36" y="220" font-family="Georgia,serif" font-size="87" letter-spacing="-5" fill="#312319">Nomaire</text>
+</svg></a>
+<h3>Nomaire</h3>
+<p><span lang="en">I designed a Figma storefront kit for ceramics and interiors brands. Product photography leads the way from collection to checkout across 16 editable desktop and mobile layouts, with two prototypes, reusable components and an English guide.</span><span lang="pt-BR">Criei um kit de loja virtual no Figma para marcas de cerâmica e decoração. A fotografia guia a compra da coleção ao checkout em 16 layouts editáveis para desktop e celular, com dois protótipos, componentes reutilizáveis e guia em inglês.</span></p>
+<a class="link" href="https://payhip.com/b/YqflB"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> ↗</a>
+</article></div></section><section id="services"><span class="num">02 / <span lang="en">Services</span><span lang="pt-BR">Serviços</span></span>
+<h2><span lang="en">How I can help</span><span lang="pt-BR">Como posso ajudar</span></h2>
+<div class="service"><h3><span lang="en">UI/UX design in Figma</span><span lang="pt-BR">Design UI/UX no Figma</span></h3><p><span lang="en">I map the steps users take and build clickable prototypes so your team can test the flow before development.</span><span lang="pt-BR">Mapeio os passos do usuário e crio protótipos navegáveis para sua equipe testar o fluxo antes do desenvolvimento.</span></p></div>
+<div class="service"><h3><span lang="en">Websites &amp; landing pages</span><span lang="pt-BR">Sites e landing pages</span></h3><p><span lang="en">I organize your offer, examples and pricing around the questions visitors ask before booking a call or requesting a quote.</span><span lang="pt-BR">Organizo sua oferta, exemplos e preços em torno das dúvidas de quem está prestes a agendar uma conversa ou pedir um orçamento.</span></p></div>
+<div class="service"><h3><span lang="en">Frontend development</span><span lang="pt-BR">Desenvolvimento frontend</span></h3><p><span lang="en">I turn Figma files into responsive pages with HTML, CSS and JavaScript, including interactive forms and reusable components.</span><span lang="pt-BR">Transformo telas do Figma em páginas responsivas com HTML, CSS e JavaScript, incluindo formulários interativos e componentes reutilizáveis.</span></p></div></section>
+<section id="about"><div class="grid">
+<div><span class="num">03 / <span lang="en">About</span><span lang="pt-BR">Sobre</span></span><h2><span lang="en">From accounting<br>to interface design</span><span lang="pt-BR">Da contabilidade<br>ao design de interfaces</span></h2></div>
+<div><p><span lang="en">Since April 2021, I’ve worked as an accountant at Contabilidade Cendon. Reviewing financial reports and tracking payroll deadlines taught me to ask three questions when designing a dashboard. Which numbers belong side by side? What changed? What needs attention today?</span><span lang="pt-BR">Sou contador na Contabilidade Cendon desde abril de 2021. A rotina com relatórios financeiros e prazos da folha me ensinou a fazer três perguntas ao criar um painel. Quais números precisam ficar lado a lado? O que mudou? O que exige atenção hoje?</span></p>
+<p><span lang="en">I’m studying Information Systems at UNA and expect to graduate in 2027.</span><span lang="pt-BR">Curso Sistemas de Informação na UNA, com conclusão prevista para 2027.</span></p></div></div></section>
+</main>
+<footer id="contact"><div class="wrap"><span class="num">04 / <span lang="en">Contact</span><span lang="pt-BR">Contato</span></span>
+<h2><span lang="en">What are you building?</span><span lang="pt-BR">Qual é o seu projeto?</span></h2>
+<p><span lang="en">Tell me your goals, timeline and what you already have. I can start with a sketch or work from your existing Figma file.</span><span lang="pt-BR">Conte o que você quer alcançar, o prazo e o que já tem em mãos. Posso começar com um esboço ou trabalhar a partir do seu arquivo no Figma.</span></p>
+<a class="email" href="mailto:cendon_p@hotmail.com">cendon_p@hotmail.com ↗</a>
+<div class="row"><small>© Pedro Cendon</small><a href="https://github.com/pedrocendon">GitHub ↗</a><a href="#top"><span lang="en">Top</span><span lang="pt-BR">Topo</span> ↑</a></div></div></footer>
+<script>
+const root=document.documentElement;
+function language(choice){
+ const pt=(choice || new URLSearchParams(location.search).get('lang'))==='pt';
+ root.lang=pt?'pt-BR':'en';
+ document.title=pt?'Pedro Cendon — Designer UI/UX e Desenvolvedor Frontend':'Pedro Cendon — UI/UX Designer & Frontend Developer';
+ document.querySelector('meta[name=description]').content=pt?'Design de interfaces no Figma e desenvolvimento frontend responsivo. Conheça Radar de Leilões e Nomaire. Projetos remotos no Brasil e no exterior.':'Freelance UI/UX design in Figma and responsive frontend development. Explore Radar de Leilões and Nomaire. Based in Brazil, available worldwide.';
+}
+language();
+document.querySelectorAll('.langs a').forEach(link=>link.addEventListener('click',event=>{
+ if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ language(link.className);
+ try{history.replaceState(null,'',link.getAttribute('href')+location.hash)}catch{}
+}));
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+function city(){
+ let seed=1226;
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio||1,2,3200/w);
+ canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+ const mobile=w<=760,x=w*(mobile ? 0.7:.737),y=h*(mobile ? 0.733:.426),r=Math.min(w*(mobile ? 0.215:.128),h*.227);
+ function rect(a,b,c,e,color){ctx.fillStyle=color;ctx.fillRect(a,b,c,e)}
+ function circle(a,b,size,color){ctx.beginPath();ctx.arc(a,b,size,0,Math.PI*2);ctx.fillStyle=color;ctx.fill()}
+ const sky=ctx.createRadialGradient(x,y,0,x,y,r*3.7);
+ ['#fff5b1','#ff9846','#e35423','#823335','#35202d','#10121c'].forEach((s,i)=>sky.addColorStop(i/5,s));
+ rect(0,0,w,h,sky);circle(x,y,r,'#ffe5a0');
+ for(let i=0;i<58;i++)rect(x-r*2,y+r*(rand()*2-1),r*4,rand()*3,'#ef7e3319');
+ ctx.save();ctx.translate(x,y);ctx.scale(r/150,r/150);
+ for(let layer=0;layer<4;layer++){
+ const colors=['#ae422b','#732b2a','#411f27','#191821'];
+ for(let a=-Math.ceil(x/r)*150;a<(w-x)*150/r;){
+ let width=10+rand()*(28+layer*16),top=30+layer*43+rand()*120-Math.min(330,Math.abs(a+width/2)*.69)*rand();
+ if(Math.abs(a+width/2)>205&&rand()<.21)top-=220;
+ const c=colors[layer];
+ rect(a,top,width,1400,c);rect(a+width*.16,top-9,width*.7,10,c);
+ rect(a,top,width*.13,900,'#ff915422');
+ if(rand()<.55){let m=rand()*85+14;rect(a+width*.43,top-m,1.7,m,c);circle(a+width*.43,top-m,1.6,'#ff7749')}
+ for(let j=top+6;j<Math.min(top+400,400);j+=7)
+ for(let k=a+3;k<a+width-2;k+=5)if(rand()<.13)rect(k,j,2,2,rand()<.84?'#ffb56188':'#99efffa6');
+ if(layer>1&&rand()<.42)rect(a+width-5,top+3,2,rand()*150+20,rand()<.5?'#ff6439':'#70d7e1');
+ a+=width+rand()*5;
+ }
+ const fog=ctx.createLinearGradient(0,30,0,280);fog.addColorStop(0,'#f8672900');fog.addColorStop(1,layer===3?'#0b0b0d':'#ff773f88');rect(-2000,30,4000,800,fog);
+ }
+ const dark='#100f14';
+ rect(-69,191,1800,900,dark);rect(-69,191,700,2,'#e16a39');
+ ctx.fillStyle=dark;ctx.beginPath();
+ ctx.moveTo(-10,89);ctx.lineTo(-21,96);ctx.lineTo(-25,126);ctx.lineTo(-19,130);ctx.lineTo(-14,114);ctx.lineTo(-16,133);ctx.lineTo(-32,165);ctx.lineTo(-14,161);ctx.lineTo(-14,184);ctx.lineTo(-20,192);ctx.lineTo(-7,192);ctx.lineTo(0,153);ctx.lineTo(7,192);ctx.lineTo(19,192);ctx.lineTo(14,184);ctx.lineTo(12,160);ctx.lineTo(21,160);ctx.lineTo(14,116);ctx.lineTo(20,131);ctx.lineTo(24,127);ctx.lineTo(19,96);ctx.lineTo(8,89);ctx.lineTo(9,84);ctx.lineTo(-10,84);ctx.fill();
+ circle(-1,76,10,dark);rect(-7,79,13,15,dark);
+ ctx.restore();
+ for(let i=0;i<Math.min(95000,w*h*.11);i++)rect(rand()*w,rand()*h,1,1,rand()<.5?'#ffffff16':'#0000001c');
+}
+if(ctx){city();if('ResizeObserver' in window)new ResizeObserver(city).observe(canvas);else window.addEventListener('resize',city)}
+</script></body></html>
