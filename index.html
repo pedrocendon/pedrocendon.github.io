@@ -123,7 +123,7 @@ article{min-width:0}
  .pending:not(:focus-within){opacity:0;transform:translateY(26px)}
  .arrived{animation:fadeUp .75s var(--ease) var(--lag,0ms) backwards}
  article.arrived:not(:focus-within) .art{animation:wipeIn .9s var(--ease) var(--lag,0ms) backwards}
- article.arrived:not(:focus-within) svg{animation:settle 1.1s var(--ease) var(--lag,0ms) backwards}
+ article.arrived:not(:focus-within) .art svg{animation:settle 1.1s var(--ease) var(--lag,0ms) backwards}
  .art.lit{transform:perspective(1100px) translateY(-5px) rotateX(var(--rx)) rotateY(var(--ry));transition-duration:.15s;box-shadow:0 22px 36px -14px #000b}
  .art.lit:after{opacity:1}
  .art:active{transform:perspective(900px) scale(.98) rotateX(2deg)}
@@ -141,14 +141,14 @@ article{min-width:0}
 <div class="wrap">
 <header>
 <a href="#top" class="brand"><svg width="34" height="30" viewBox="0 0 34 30" fill="#ff7845" aria-hidden="true"><path d="M0 27 9 3h15l-3 7h-8l-1 3h8l-3 6H9l-3 8zM26 3h8l-3 7h-7l-4 11h8l-3 6H10l3-6h2z"/></svg>Pedro Cendon</a>
-<nav><a href="#work"><span lang="en">Work</span><span lang="pt-BR">Projetos</span></a><a href="#services"><span lang="en">Services</span><span lang="pt-BR">Serviços</span></a><a href="#about"><span lang="en">About</span><span lang="pt-BR">Sobre</span></a><a href="#contact"><span lang="en">Contact</span><span lang="pt-BR">Contato</span> ↗</a></nav>
+<nav><a href="#work"><span lang="en">Work</span><span lang="pt-BR">Projetos</span></a><a href="#services"><span lang="en">Services</span><span lang="pt-BR">Serviços</span></a><a href="#about"><span lang="en">About</span><span lang="pt-BR">Sobre</span></a><a href="#contact"><span lang="en">Contact</span><span lang="pt-BR">Contato</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a></nav>
 <div class="langs"><a href="?lang=en" class="en" aria-label="English">EN</a> / <a class="pt" href="?lang=pt" aria-label="Português">PT</a></div>
 </header>
 <div class="intro">
 <div class="label"><span lang="en">Available for freelance work</span><span lang="pt-BR">Disponível para projetos freelance</span></div>
 <h1><span class="line"><span>Pedro</span></span> <span class="line"><span>Cendon<b>.</b></span></span></h1>
 <div class="role"><span lang="en">UI/UX Designer &amp;</span><span lang="pt-BR">Designer UI/UX e</span><br><span lang="en">Frontend Developer</span><span lang="pt-BR">Desenvolvedor Frontend</span></div>
-<div class="actions"><a class="btn" href="#contact"><span lang="en">Start a project</span><span lang="pt-BR">Vamos conversar</span> <span>↗</span></a><a href="#work"><span lang="en">View work</span><span lang="pt-BR">Ver projetos</span> ↓</a></div>
+<div class="actions"><a class="btn" href="#contact"><span lang="en">Start a project</span><span lang="pt-BR">Vamos conversar</span> <span><svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></span></a><a href="#work"><span lang="en">View work</span><span lang="pt-BR">Ver projetos</span> ↓</a></div>
 </div>
 <div class="row strip"><small>Belo Horizonte, <span lang="en">Brazil</span><span lang="pt-BR">Brasil</span> &nbsp; / &nbsp; UTC−3</small>
 <button type="button" class="motion" hidden><span class="pause"><span lang="en">Pause motion</span><span lang="pt-BR">Pausar efeitos</span></span><span class="play"><span lang="en">Play motion</span><span lang="pt-BR">Ativar efeitos</span></span></button>
@@ -170,7 +170,7 @@ article{min-width:0}
 </svg></a>
 <h3>Radar de Leilões</h3>
 <p><span lang="en">I designed and built a real estate auction tracker. Buyers can search, save properties and see when prices drop or auctions move to another date or get canceled.</span><span lang="pt-BR">Projetei e desenvolvi uma interface para acompanhar leilões de imóveis. Quem compra pode buscar e salvar imóveis e receber alertas de queda de preço, mudança de data ou cancelamento.</span></p>
-<a class="link" href="https://github.com/pedrocendon/radar-de-leiloes"><span lang="en">Watch the 37s demo in Portuguese</span><span lang="pt-BR">Ver demonstração de 37 segundos</span> ↗</a>
+<a class="link" href="https://github.com/pedrocendon/radar-de-leiloes"><span lang="en">Watch the 37s demo in Portuguese</span><span lang="pt-BR">Ver demonstração de 37 segundos</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article>
 <article>
 <a class="art" href="https://payhip.com/b/YqflB" aria-label="Nomaire · Payhip">
@@ -184,7 +184,7 @@ article{min-width:0}
 </svg></a>
 <h3>Nomaire</h3>
 <p><span lang="en">I designed a Figma storefront kit for ceramics and interiors brands. Product photography leads the way from collection to checkout across 16 editable desktop and mobile layouts, with two prototypes, reusable components and an English guide.</span><span lang="pt-BR">Criei um kit de loja virtual no Figma para marcas de cerâmica e decoração. A fotografia guia a compra da coleção ao checkout em 16 layouts editáveis para desktop e celular, com dois protótipos, componentes reutilizáveis e guia em inglês.</span></p>
-<a class="link" href="https://payhip.com/b/YqflB"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> ↗</a>
+<a class="link" href="https://payhip.com/b/YqflB"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article>
 <article>
 <a class="art" href="https://payhip.com/b/50zTL" aria-label="Monthwell · Payhip">
@@ -192,7 +192,7 @@ article{min-width:0}
 <h3>Monthwell</h3>
 <small class="accent" style="margin-bottom:12px">Figma / <span lang="en">Accounting portal</span><span lang="pt-BR">Portal contábil</span></small>
 <p><span lang="en">I designed a review queue for accountants. From the queue, reviewers can open a statement, approve it or request a replacement and see the outcome of each decision.</span><span lang="pt-BR">Criei uma fila de revisão para contadores. A partir dela, é possível abrir um extrato, aprová-lo ou solicitar outro documento e conferir o resultado de cada decisão.</span></p>
-<a class="link" href="https://payhip.com/b/50zTL"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> ↗</a>
+<a class="link" href="https://payhip.com/b/50zTL"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article>
 <article>
 <a class="art" href="https://payhip.com/b/b6r0z" aria-label="Porch &amp; Pine · Payhip">
@@ -200,7 +200,7 @@ article{min-width:0}
 <h3>Porch &amp; Pine</h3>
 <small class="accent" style="margin-bottom:12px">Figma / <span lang="en">Home services</span><span lang="pt-BR">Serviços residenciais</span></small>
 <p><span lang="en">I designed a four-step quote request for a painting company. Across 12 desktop and mobile screens, homeowners choose the type of work, share property details and pick a time for a visit.</span><span lang="pt-BR">Desenhei um pedido de orçamento em quatro etapas para uma empresa de pintura. Em 12 telas para desktop e celular, o cliente escolhe o serviço, informa os dados do imóvel e seleciona um horário para a visita.</span></p>
-<a class="link" href="https://payhip.com/b/b6r0z"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> ↗</a>
+<a class="link" href="https://payhip.com/b/b6r0z"><span lang="en">Preview the Figma kit on Payhip</span><span lang="pt-BR">Ver o kit no Payhip</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article>
 <article>
 <a class="art" href="https://payhip.com/b/ofykY" aria-label="Evenform · Payhip">
@@ -208,7 +208,7 @@ article{min-width:0}
 <h3>Evenform</h3>
 <small class="accent" style="margin-bottom:12px">Figma / <span lang="en">Pilates booking</span><span lang="pt-BR">Reserva de aulas de Pilates</span></small>
 <p><span lang="en">I designed a Pilates booking flow for desktop and mobile. The 12 editable screens let studio teams test the reservation process and adapt the components to their own classes.</span><span lang="pt-BR">Desenhei o fluxo de reserva de aulas de Pilates para computador e celular. Com 12 telas editáveis, a equipe do estúdio pode testar o agendamento e adaptar os componentes às aulas que oferece.</span></p>
-<a class="link" href="https://payhip.com/b/ofykY"><span lang="en">View project on Payhip</span><span lang="pt-BR">Ver projeto no Payhip</span> ↗</a>
+<a class="link" href="https://payhip.com/b/ofykY"><span lang="en">View project on Payhip</span><span lang="pt-BR">Ver projeto no Payhip</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article>
 <article>
 <a class="art" href="https://contra.com/p/6WooZXQR-relayscope-ai-research-workspace" aria-label="Relayscope · Contra">
@@ -216,7 +216,7 @@ article{min-width:0}
 <h3>Relayscope</h3>
 <small class="accent" style="margin-bottom:12px">Figma / <span lang="en">AI research workspace</span><span lang="pt-BR">Pesquisa com IA</span></small>
 <p><span lang="en">I designed a research workspace where readers can check an AI answer against its sources. The prototype connects each citation to a supporting passage and lets readers return to the answer without losing context.</span><span lang="pt-BR">Criei uma interface para conferir respostas de IA com base nas fontes consultadas. No protótipo, cada citação leva ao trecho que sustenta a resposta e permite voltar à leitura sem perder o contexto.</span></p>
-<a class="link" href="https://contra.com/p/6WooZXQR-relayscope-ai-research-workspace"><span lang="en">View project on Contra</span><span lang="pt-BR">Ver projeto no Contra</span> ↗</a>
+<a class="link" href="https://contra.com/p/6WooZXQR-relayscope-ai-research-workspace"><span lang="en">View project on Contra</span><span lang="pt-BR">Ver projeto no Contra</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
 </article></div></section><section id="services"><span class="num">02 / <span lang="en">Services</span><span lang="pt-BR">Serviços</span></span>
 <h2><span lang="en">How I can help</span><span lang="pt-BR">Como posso ajudar</span></h2>
 <div class="service"><h3><span lang="en">UI/UX design in Figma</span><span lang="pt-BR">Design UI/UX no Figma</span></h3><p><span lang="en">I map the steps users take and build clickable prototypes so your team can test the flow before development.</span><span lang="pt-BR">Mapeio os passos do usuário e crio protótipos navegáveis para sua equipe testar o fluxo antes do desenvolvimento.</span></p></div>
@@ -230,8 +230,8 @@ article{min-width:0}
 <footer id="contact"><div class="wrap"><span class="num">04 / <span lang="en">Contact</span><span lang="pt-BR">Contato</span></span>
 <h2><span lang="en">What are you building?</span><span lang="pt-BR">Qual é o seu projeto?</span></h2>
 <p><span lang="en">Tell me your goals, timeline and what you already have. I can start with a sketch or work from your existing Figma file.</span><span lang="pt-BR">Conte o que você quer alcançar, o prazo e o que já tem em mãos. Posso começar com um esboço ou trabalhar a partir do seu arquivo no Figma.</span></p>
-<a class="email" href="mailto:cendon_p@hotmail.com">cendon_p@hotmail.com ↗</a>
-<div class="row"><small>© Pedro Cendon</small><a href="https://github.com/pedrocendon">GitHub ↗</a><a href="#top"><span lang="en">Top</span><span lang="pt-BR">Topo</span> ↑</a></div></div></footer>
+<a class="email" href="mailto:cendon_p@hotmail.com">cendon_p@hotmail.com <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
+<div class="row"><small>© Pedro Cendon</small><a href="https://github.com/pedrocendon">GitHub <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a><a href="#top"><span lang="en">Top</span><span lang="pt-BR">Topo</span> ↑</a></div></div></footer>
 <script>
 const root=document.documentElement;
 function language(choice){
@@ -387,6 +387,7 @@ function setup(){
 }
 document.addEventListener('focusin',e=>{const el=e.target.closest('.pending');if(el)reveal(el)});
 motion.addEventListener('click',()=>{
+ hero.classList.remove('opening');
  paused=!paused;
  try{localStorage.setItem('pc-motion',paused?'off':'on')}catch{}
  setup();
@@ -412,6 +413,9 @@ if(ctx&&fx){
  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;loop()}).observe(hero);
  document.addEventListener('visibilitychange',loop);
 }
-if(!location.hash&&!stopped())hero.classList.add('opening');
+if(!location.hash&&!stopped()){
+ hero.classList.add('opening');
+ hero.addEventListener('animationend',e=>{if(e.animationName==='establish')hero.classList.remove('opening')});
+}
 setup();
 </script></body></html>
