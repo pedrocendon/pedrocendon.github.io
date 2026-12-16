@@ -134,6 +134,17 @@ article{min-width:0}
 @media(prefers-reduced-motion:reduce){.art:hover svg,.btn:hover span:last-child{transform:none}*::after{transition:none!important}}
 @media print{.pending{opacity:1!important;transform:none!important}.motion{display:none}}
 
+
+/* Radar Web 2.1 portfolio integration */
+.radar-case-cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .72s var(--ease)}
+.radar-case-cover{background:#192427}
+.radar-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:auto}
+.radar-links .link{margin-top:0;color:var(--paper);font-weight:600;border-color:var(--accent)}
+.radar-secondary{font-size:13px;color:#bbb9b8;border-bottom:1px solid #ffffff25;padding-bottom:3px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.radar-case-cover:hover img{transform:scale(1.035)}html:not(.still) article.arrived:not(:focus-within) .radar-case-cover img{animation:settle 1.1s var(--ease) var(--lag,0ms) backwards}}
+.still .radar-case-cover:hover img{transform:none}
+@media(prefers-reduced-motion:reduce){.radar-case-cover:hover img{transform:none}}
+
 </style></head>
 <body>
 <div class="hero" id="top">
@@ -158,19 +169,16 @@ article{min-width:0}
 <section id="work" style="scroll-margin-top:20px"><span class="num">01 / <span lang="en">Portfolio</span><span lang="pt-BR">Portfólio</span></span><h2><span lang="en">Selected work</span><span lang="pt-BR">Projetos em destaque</span></h2>
 <div class="grid">
 <article>
-<a class="art" href="https://github.com/pedrocendon/radar-de-leiloes" aria-label="Radar de Leilões · GitHub">
-<svg viewBox="0 0 600 400" aria-hidden="true">
-<defs><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#164d55"/><stop offset="1" stop-color="#071b24"/></linearGradient><pattern id="mesh" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#89f8da" opacity=".12"/></pattern></defs>
-<path fill="url(#blue)" d="M0 0H600V400H0z"/><path fill="url(#mesh)" d="M0 0H600V400H0z"/>
-<g transform="translate(390 202)" stroke="#6cfadc" fill="none">
-<circle r="176" opacity=".24"/><circle r="133" opacity=".42"/><circle r="90" opacity=".6"/><circle r="48"/>
-<path d="M0 0 90-151A176 176 0 0 1 175-19Z" fill="#6cfadc" fill-opacity=".23" stroke="none"/><path d="M0 0 175-19"/>
-<g fill="#afffe7"><circle r="6"/><circle cx="101" cy="-86" r="6"/><circle cx="37" cy="82" r="5"/></g></g>
-<g fill="white" font-family="Arial" font-weight="bold" font-size="59" letter-spacing="-3"><text x="42" y="187">Radar de</text><text x="42" y="247">Leilões</text></g>
-</svg></a>
-<h3>Radar de Leilões</h3>
-<p><span lang="en">I designed and built a real estate auction tracker. Buyers can search, save properties and see when prices drop or auctions move to another date or get canceled.</span><span lang="pt-BR">Projetei e desenvolvi uma interface para acompanhar leilões de imóveis. Quem compra pode buscar e salvar imóveis e receber alertas de queda de preço, mudança de data ou cancelamento.</span></p>
-<a class="link" href="https://github.com/pedrocendon/radar-de-leiloes"><span lang="en">Watch the 37s demo in Portuguese</span><span lang="pt-BR">Ver demonstração de 37 segundos</span> <svg class="arrow" width="1em" height="1em" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-.14em"><path d="M3 17 16 4M4 4H16V16"/></svg></a>
+<a class="art radar-case-cover" data-radar-case href="radar-web.html?lang=en" aria-label="Radar Web 2.1 — case study" data-label-pt="Radar Web 2.1 — estudo de caso">
+<img src="assets/radar-2.1.webp" width="1440" height="960" alt="Radar Web 2.1 dashboard" data-alt-pt="Painel Radar Web 2.1" loading="lazy">
+</a>
+<h3>Radar de Leilões · Web 2.1</h3>
+<small class="accent" style="margin-bottom:12px">UI/UX · Frontend / <span lang="en">Real estate web app</span><span lang="pt-BR">Plataforma web imobiliária</span></small>
+<p><span lang="en">I evolved a real estate auction tracker into a responsive web workspace: photo-first property cards, galleries, side-by-side comparisons, financial simulation and account-based tracking.</span><span lang="pt-BR">Evoluí um rastreador de leilões de imóveis para uma plataforma web responsiva: cards com fotos, galerias, comparações lado a lado, simulador financeiro e acompanhamento por conta.</span></p>
+<div class="radar-links">
+<a class="link radar-primary" data-radar-case href="radar-web.html?lang=en"><span lang="en">Explore the Web 2.1 case study</span><span lang="pt-BR">Ver estudo de caso Web 2.1</span> ↗</a>
+<a class="radar-secondary" href="https://github.com/pedrocendon/radar-de-leiloes"><span lang="en">Original desktop demo (37s, Portuguese)</span><span lang="pt-BR">Demonstração desktop original (37s)</span> ↗</a>
+</div>
 </article>
 <article>
 <a class="art" href="https://payhip.com/b/YqflB" aria-label="Nomaire · Payhip">
@@ -237,6 +245,10 @@ const root=document.documentElement;
 function language(choice){
  const pt=(choice || new URLSearchParams(location.search).get('lang'))==='pt';
  root.lang=pt?'pt-BR':'en';
+ for(const link of document.querySelectorAll('[data-radar-case]'))link.href='radar-web.html?lang='+(pt?'pt':'en');
+ const cover=document.querySelector('.radar-case-cover');
+ cover.setAttribute('aria-label',pt?cover.dataset.labelPt:'Radar Web 2.1 — case study');
+ cover.querySelector('img').alt=pt?cover.querySelector('img').dataset.altPt:'Radar Web 2.1 dashboard';
  document.title=pt?'Pedro Cendon — Designer UI/UX e Desenvolvedor Frontend':'Pedro Cendon — UI/UX Designer & Frontend Developer';
  document.querySelector('meta[name=description]').content=pt?'Design de interfaces no Figma e desenvolvimento frontend responsivo. Conheça Radar de Leilões e Nomaire. Projetos remotos no Brasil e no exterior.':'Freelance UI/UX design in Figma and responsive frontend development. Explore Radar de Leilões and Nomaire. Based in Brazil, available worldwide.';
 }
